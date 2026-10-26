@@ -1,8 +1,10 @@
 use ExtUtils::MakeMaker;
 WriteMakefile(
     NAME         => 'Palm::TreoPhoneCallDB',
-    META_MERGE => {
+    META_ADD => {
         license => 'open_source',
+},
+META_MERGE => {
         resources => {
 	    repository => 'https://github.com/DrHyde/perl-modules-Palm-TreoPhoneCallDB',
 	    bugtracker => 'https://github.com/DrHyde/perl-modules-Palm-TreoPhoneCallDB/issues'
